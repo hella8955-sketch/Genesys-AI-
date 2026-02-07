@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import Header from './components/Header';
 import VideoAnalyzer from './components/VideoAnalyzer';
 import ResultsDashboard from './components/ResultsDashboard';
@@ -69,6 +70,7 @@ const App: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-slate-950 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-slate-950 to-black text-slate-200 font-sans selection:bg-cyan-500/30">
+      <Analytics />
       <Header 
         currentMode={mode} 
         setMode={setMode} 
