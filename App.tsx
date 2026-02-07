@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import Header from './components/Header';
 import VideoAnalyzer from './components/VideoAnalyzer';
 import ResultsDashboard from './components/ResultsDashboard';
@@ -108,6 +109,8 @@ const App: React.FC = () => {
       <footer className="fixed bottom-0 w-full py-2 bg-slate-950 border-t border-slate-900 text-center text-xs text-slate-600 z-50 bg-slate-950/90 backdrop-blur">
         <p>POWERED BY GEMINI 3 PRO & VEO • GENESYS SECURITY SYSTEMS v1.0</p>
       </footer>
+      
+      <SpeedInsights />
     </div>
   );
 };
